@@ -1,0 +1,116 @@
+﻿@use '../../../styles/page';
+
+.recurring-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) 1fr;
+  gap: 24px;
+}
+
+.check {
+  display: flex;
+  grid-template-columns: none;
+  align-items: center;
+  gap: 10px;
+}
+
+.check input {
+  width: auto;
+}
+
+.rules-list {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+}
+
+.rule-card {
+  border: 1px solid #dbe4df;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 18px;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.06);
+}
+
+.rule-head,
+.rule-body,
+.row-actions,
+.actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.rule-head div {
+  flex: 1;
+}
+
+.rule-head strong,
+.rule-head small {
+  display: block;
+}
+
+.rule-head small {
+  color: #687771;
+}
+
+.swatch {
+  width: 14px;
+  height: 42px;
+  border-radius: 8px;
+}
+
+.status {
+  border-radius: 999px;
+  padding: 5px 10px;
+  background: #dcfce7;
+  color: #15803d;
+  font-weight: 800;
+  font-size: 0.82rem;
+}
+
+.status.paused {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.rule-body {
+  margin: 16px 0;
+  color: #34423c;
+}
+
+.primary-button,
+.secondary-button,
+.row-actions button {
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.primary-button {
+  border: 0;
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.secondary-button,
+.row-actions button {
+  border: 1px solid #cbd8d2;
+  background: #ffffff;
+  color: #34423c;
+}
+
+.row-actions .danger {
+  color: #b42318;
+}
+
+.empty {
+  color: #687771;
+}
+
+@media (max-width: 980px) {
+  .recurring-grid {
+    grid-template-columns: 1fr;
+  }
+}
