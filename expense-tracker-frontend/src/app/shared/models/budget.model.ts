@@ -1,4 +1,4 @@
-﻿export interface BudgetRequest {
+export interface BudgetRequest {
   categoryId: number;
   monthlyLimit: number;
   month: number;

@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.auth;
+package com.viraj.expensetracker.auth;
 
 import com.viraj.expensetracker.auth.dto.AuthResponse;
 import com.viraj.expensetracker.auth.dto.LoginRequest;

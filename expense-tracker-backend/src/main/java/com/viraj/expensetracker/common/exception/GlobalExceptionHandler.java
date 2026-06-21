@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.common.exception;
+package com.viraj.expensetracker.common.exception;
 
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.http.HttpStatus;

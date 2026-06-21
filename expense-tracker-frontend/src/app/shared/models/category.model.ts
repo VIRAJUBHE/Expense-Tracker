@@ -1,4 +1,4 @@
-﻿export type TransactionType = 'INCOME' | 'EXPENSE';
+export type TransactionType = 'INCOME' | 'EXPENSE';
 
 export interface Category {
   id: number;

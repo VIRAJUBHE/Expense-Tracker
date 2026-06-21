@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.category;
+package com.viraj.expensetracker.category;
 
 import com.viraj.expensetracker.category.dto.CategoryRequest;
 import com.viraj.expensetracker.category.dto.CategoryResponse;

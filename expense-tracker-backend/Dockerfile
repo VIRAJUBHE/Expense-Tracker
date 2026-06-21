@@ -1,4 +1,4 @@
-﻿FROM eclipse-temurin:17-jdk-jammy AS build
+FROM eclipse-temurin:17-jdk-jammy AS build
 WORKDIR /workspace
 COPY mvnw mvnw
 COPY .mvn .mvn

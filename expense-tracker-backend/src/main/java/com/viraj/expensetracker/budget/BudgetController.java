@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.budget;
+package com.viraj.expensetracker.budget;
 
 import com.viraj.expensetracker.budget.dto.BudgetRequest;
 import com.viraj.expensetracker.budget.dto.BudgetResponse;

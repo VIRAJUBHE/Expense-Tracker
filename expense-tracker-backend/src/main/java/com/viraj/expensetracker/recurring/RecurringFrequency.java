@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.recurring;
+package com.viraj.expensetracker.recurring;
 
 public enum RecurringFrequency {
     DAILY,

@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.security;
+package com.viraj.expensetracker.security;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;

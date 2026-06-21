@@ -1,4 +1,4 @@
-﻿import { TransactionType } from './category.model';
+import { TransactionType } from './category.model';
 
 export interface Transaction {
   id: number;

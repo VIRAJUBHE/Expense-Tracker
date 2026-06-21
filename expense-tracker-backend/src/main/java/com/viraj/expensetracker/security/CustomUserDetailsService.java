@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.security;
+package com.viraj.expensetracker.security;
 
 import com.viraj.expensetracker.user.User;
 import com.viraj.expensetracker.user.UserRepository;

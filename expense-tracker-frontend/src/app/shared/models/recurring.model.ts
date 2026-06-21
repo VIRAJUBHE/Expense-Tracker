@@ -1,4 +1,4 @@
-﻿import { TransactionType } from './category.model';
+import { TransactionType } from './category.model';
 
 export type RecurringFrequency = 'DAILY' | 'WEEKLY' | 'MONTHLY';
 

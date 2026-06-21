@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.analytics.dto;
+package com.viraj.expensetracker.analytics.dto;
 
 import java.math.BigDecimal;
 

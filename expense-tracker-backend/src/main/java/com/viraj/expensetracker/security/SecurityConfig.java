@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.security;
+package com.viraj.expensetracker.security;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;

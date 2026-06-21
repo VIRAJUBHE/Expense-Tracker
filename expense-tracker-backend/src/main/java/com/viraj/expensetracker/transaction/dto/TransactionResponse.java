@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.transaction.dto;
+package com.viraj.expensetracker.transaction.dto;
 
 import com.viraj.expensetracker.common.model.TransactionType;
 

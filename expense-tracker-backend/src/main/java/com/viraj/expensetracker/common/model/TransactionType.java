@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.common.model;
+package com.viraj.expensetracker.common.model;
 
 public enum TransactionType {
     INCOME,

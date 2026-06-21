@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.budget;
+package com.viraj.expensetracker.budget;
 
 import com.viraj.expensetracker.category.Category;
 import com.viraj.expensetracker.user.User;
@@ -18,7 +18,7 @@ import java.math.BigDecimal;
 @Entity
 @Table(name = "budgets", uniqueConstraints = @UniqueConstraint(
         name = "uk_budgets_user_category_month_year",
-        columnNames = {"user_id", "category_id", "month", "year"}
+        columnNames = {"user_id", "category_id", "budget_month", "budget_year"}
 ))
 public class Budget {
 
@@ -37,10 +37,10 @@ public class Budget {
     @Column(nullable = false, precision = 12, scale = 2)
     private BigDecimal monthlyLimit;
 
-    @Column(nullable = false)
+    @Column(name = "budget_month", nullable = false)
     private Integer month;
 
-    @Column(nullable = false)
+    @Column(name = "budget_year", nullable = false)
     private Integer year;
 
     protected Budget() {
@@ -68,3 +68,4 @@ public class Budget {
 
     public Integer getYear() { return year; }
 }
+

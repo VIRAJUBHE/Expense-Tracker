@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.user;
+package com.viraj.expensetracker.user;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

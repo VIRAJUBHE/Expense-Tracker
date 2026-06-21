@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.user;
+package com.viraj.expensetracker.user;
 
 import com.viraj.expensetracker.common.exception.ResourceNotFoundException;
 import org.springframework.security.core.context.SecurityContextHolder;

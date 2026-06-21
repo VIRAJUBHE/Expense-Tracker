@@ -1,4 +1,4 @@
-﻿# OS and editor files
+# OS and editor files
 .DS_Store
 Thumbs.db
 .idea/
@@ -34,3 +34,6 @@ docker-data/
 # IDE project metadata
 .classpath
 .project
+
+# Local Maven cache used during verification
+.m2/

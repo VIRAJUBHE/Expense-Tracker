@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.category;
+package com.viraj.expensetracker.category;
 
 import com.viraj.expensetracker.common.model.TransactionType;
 import org.springframework.data.jpa.repository.JpaRepository;

@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.common.exception;
+package com.viraj.expensetracker.common.exception;
 
 import java.time.Instant;
 import java.util.Map;

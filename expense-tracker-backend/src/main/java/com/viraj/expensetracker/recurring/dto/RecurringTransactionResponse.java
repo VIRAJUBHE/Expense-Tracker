@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.recurring.dto;
+package com.viraj.expensetracker.recurring.dto;
 
 import com.viraj.expensetracker.common.model.TransactionType;
 import com.viraj.expensetracker.recurring.RecurringFrequency;

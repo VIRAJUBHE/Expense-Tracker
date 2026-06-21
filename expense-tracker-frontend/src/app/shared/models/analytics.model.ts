@@ -1,4 +1,4 @@
-﻿export interface SpendByCategory {
+export interface SpendByCategory {
   categoryId: number;
   categoryName: string;
   categoryColor: string;

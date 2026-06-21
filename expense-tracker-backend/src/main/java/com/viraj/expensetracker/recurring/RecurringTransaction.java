@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.recurring;
+package com.viraj.expensetracker.recurring;
 
 import com.viraj.expensetracker.category.Category;
 import com.viraj.expensetracker.common.model.TransactionType;

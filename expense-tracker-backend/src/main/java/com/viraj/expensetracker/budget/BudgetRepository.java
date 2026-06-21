@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.budget;
+package com.viraj.expensetracker.budget;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;

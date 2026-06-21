@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.category.dto;
+package com.viraj.expensetracker.category.dto;
 
 import com.viraj.expensetracker.common.model.TransactionType;
 import jakarta.validation.constraints.NotBlank;

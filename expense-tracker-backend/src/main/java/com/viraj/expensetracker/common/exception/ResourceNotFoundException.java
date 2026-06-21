@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.common.exception;
+package com.viraj.expensetracker.common.exception;
 
 public class ResourceNotFoundException extends RuntimeException {
     public ResourceNotFoundException(String message) {

@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.budget.dto;
+package com.viraj.expensetracker.budget.dto;
 
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.Max;

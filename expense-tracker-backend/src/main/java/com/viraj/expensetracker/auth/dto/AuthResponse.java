@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.auth.dto;
+package com.viraj.expensetracker.auth.dto;
 
 public record AuthResponse(
         String token,

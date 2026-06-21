@@ -1,4 +1,4 @@
-﻿# Expense Tracker & Budget Planner
+# Expense Tracker & Budget Planner
 
 A professional full-stack portfolio project for tracking income, expenses, budgets, recurring transactions, and spending analytics. The codebase is intentionally structured like a real entry-level Java/Angular project: layered Spring Boot APIs, DTOs, validation, JWT security, Angular standalone components, route guards, Docker Compose, and CI.
 

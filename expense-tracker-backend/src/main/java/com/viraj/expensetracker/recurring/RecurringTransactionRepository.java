@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.recurring;
+package com.viraj.expensetracker.recurring;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.user;
+package com.viraj.expensetracker.user;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

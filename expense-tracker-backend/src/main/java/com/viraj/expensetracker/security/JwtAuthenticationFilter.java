@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.security;
+package com.viraj.expensetracker.security;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

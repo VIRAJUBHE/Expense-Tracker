@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.analytics;
+package com.viraj.expensetracker.analytics;
 
 import com.viraj.expensetracker.analytics.dto.MonthlyTrendResponse;
 import com.viraj.expensetracker.analytics.dto.MonthlyTypeTotal;

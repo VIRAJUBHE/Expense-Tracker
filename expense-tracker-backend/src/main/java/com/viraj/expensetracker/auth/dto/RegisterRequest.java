@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker.auth.dto;
+package com.viraj.expensetracker.auth.dto;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
