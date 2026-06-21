@@ -1,0 +1,116 @@
+﻿@use '../../../styles/page';
+
+.transaction-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) 1fr;
+  gap: 24px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(120px, 1fr));
+  gap: 12px;
+  align-items: end;
+  margin-bottom: 18px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 780px;
+}
+
+th,
+td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #e5ece8;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  color: #687771;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  margin-right: 8px;
+}
+
+.income {
+  color: #15803d;
+  font-weight: 800;
+}
+
+.expense {
+  color: #b42318;
+  font-weight: 800;
+}
+
+.row-actions,
+.actions,
+.pagination {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.row-actions button,
+.secondary-button,
+.primary-button,
+.pagination button {
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.primary-button {
+  border: 0;
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.secondary-button,
+.row-actions button,
+.pagination button {
+  border: 1px solid #cbd8d2;
+  background: #ffffff;
+  color: #34423c;
+}
+
+.row-actions .danger {
+  color: #b42318;
+}
+
+.pagination {
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.empty {
+  text-align: center;
+  color: #687771;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+@media (max-width: 1100px) {
+  .transaction-grid,
+  .filters {
+    grid-template-columns: 1fr;
+  }
+}

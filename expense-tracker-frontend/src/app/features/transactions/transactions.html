@@ -1,0 +1,124 @@
+﻿<section class="page-header">
+  <div>
+    <p class="eyebrow">Transactions</p>
+    <h1>Track income and expenses</h1>
+    <p>Record daily money movement and filter history by date, category, and type.</p>
+  </div>
+</section>
+
+<section class="transaction-grid">
+  <form class="panel" [formGroup]="form" (ngSubmit)="submit()">
+    <h2>{{ editingId ? 'Edit transaction' : 'Add transaction' }}</h2>
+
+    <label>
+      Type
+      <select formControlName="type">
+        @for (type of typeOptions; track type) {
+          <option [value]="type">{{ type }}</option>
+        }
+      </select>
+    </label>
+
+    <label>
+      Category
+      <select formControlName="categoryId">
+        <option [ngValue]="0">Select category</option>
+        @for (category of filteredCategories(); track category.id) {
+          <option [ngValue]="category.id">{{ category.name }}</option>
+        }
+      </select>
+    </label>
+
+    <label>
+      Amount
+      <input type="number" formControlName="amount" min="0.01" step="0.01" />
+    </label>
+
+    <label>
+      Date
+      <input type="date" formControlName="transactionDate" />
+    </label>
+
+    <label>
+      Description
+      <textarea formControlName="description" rows="3" placeholder="UPI, cash, notes"></textarea>
+    </label>
+
+    @if (errorMessage) {
+      <div class="alert">{{ errorMessage }}</div>
+    }
+
+    <div class="actions">
+      <button class="primary-button" type="submit">{{ editingId ? 'Update' : 'Create' }}</button>
+      <button class="secondary-button" type="button" (click)="resetForm()">Clear</button>
+    </div>
+  </form>
+
+  <div class="panel list-panel">
+    <form class="filters" [formGroup]="filters" (ngSubmit)="loadTransactions(0)">
+      <label>From <input type="date" formControlName="fromDate" /></label>
+      <label>To <input type="date" formControlName="toDate" /></label>
+      <label>
+        Type
+        <select formControlName="type">
+          <option [ngValue]="null">All</option>
+          @for (type of typeOptions; track type) {
+            <option [ngValue]="type">{{ type }}</option>
+          }
+        </select>
+      </label>
+      <label>
+        Category
+        <select formControlName="categoryId">
+          <option [ngValue]="null">All</option>
+          @for (category of categories(); track category.id) {
+            <option [ngValue]="category.id">{{ category.name }}</option>
+          }
+        </select>
+      </label>
+      <button class="primary-button" type="submit">Apply</button>
+    </form>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Category</th>
+            <th>Type</th>
+            <th>Amount</th>
+            <th>Description</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (transaction of page?.content ?? []; track transaction.id) {
+            <tr>
+              <td>{{ transaction.transactionDate | date: 'mediumDate' }}</td>
+              <td><span class="dot" [style.background]="transaction.categoryColor"></span>{{ transaction.categoryName }}</td>
+              <td>{{ transaction.type }}</td>
+              <td [class.expense]="transaction.type === 'EXPENSE'" [class.income]="transaction.type === 'INCOME'">
+                {{ transaction.amount | currency: 'INR' }}
+              </td>
+              <td>{{ transaction.description || '-' }}</td>
+              <td class="row-actions">
+                <button type="button" (click)="edit(transaction)">Edit</button>
+                <button type="button" class="danger" (click)="delete(transaction)">Delete</button>
+              </td>
+            </tr>
+          } @empty {
+            <tr><td colspan="6" class="empty">No transactions found.</td></tr>
+          }
+        </tbody>
+      </table>
+    </div>
+
+    @if (page) {
+      <div class="pagination">
+        <span>Page {{ page.number + 1 }} of {{ page.totalPages || 1 }}</span>
+        <button type="button" (click)="loadTransactions(page.number - 1)" [disabled]="page.first">Previous</button>
+        <button type="button" (click)="loadTransactions(page.number + 1)" [disabled]="page.last">Next</button>
+      </div>
+    }
+  </div>
+</section>
