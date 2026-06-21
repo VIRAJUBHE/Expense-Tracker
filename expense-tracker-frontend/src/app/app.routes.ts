@@ -14,10 +14,12 @@ export const routes: Routes = [
       { path: 'categories', loadComponent: () => import('./features/categories/categories').then((m) => m.CategoriesComponent) },
       { path: 'transactions', loadComponent: () => import('./features/transactions/transactions').then((m) => m.TransactionsComponent) },
       { path: 'budgets', loadComponent: () => import('./features/budgets/budgets').then((m) => m.BudgetsComponent) },
+      { path: 'recurring', loadComponent: () => import('./features/recurring/recurring').then((m) => m.RecurringTransactionsComponent) },
       { path: '', pathMatch: 'full', redirectTo: 'dashboard' },
     ],
   },
   { path: '**', redirectTo: 'dashboard' },
 ];
+
 
 
