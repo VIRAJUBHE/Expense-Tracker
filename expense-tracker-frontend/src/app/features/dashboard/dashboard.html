@@ -1,0 +1,36 @@
+﻿<section class="page-header dashboard-header">
+  <div>
+    <p class="eyebrow">Dashboard</p>
+    <h1>Expense Tracker & Budget Planner</h1>
+    <p>Quick visibility into this month’s spend and the recent income-expense trend.</p>
+  </div>
+</section>
+
+<section class="summary-grid">
+  <article>
+    <span>6-month income</span>
+    <strong>{{ totalIncome | currency: 'INR' }}</strong>
+  </article>
+  <article>
+    <span>6-month expense</span>
+    <strong>{{ totalExpense | currency: 'INR' }}</strong>
+  </article>
+  <article>
+    <span>This month spent</span>
+    <strong>{{ currentMonthExpense | currency: 'INR' }}</strong>
+  </article>
+</section>
+
+<section class="chart-grid">
+  <article class="panel chart-panel">
+    <h2>Spend by category</h2>
+    <div class="chart-box"><canvas #spendChart></canvas></div>
+    @if (!spendByCategory.length) { <p class="empty">No expense data for this month yet.</p> }
+  </article>
+
+  <article class="panel chart-panel wide">
+    <h2>Income vs expense trend</h2>
+    <div class="chart-box"><canvas #trendChart></canvas></div>
+    @if (!trend.length) { <p class="empty">No trend data available yet.</p> }
+  </article>
+</section>

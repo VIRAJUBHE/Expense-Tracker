@@ -1,0 +1,67 @@
+﻿@use '../../../styles/page';
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: end;
+}
+
+.summary-grid,
+.chart-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.summary-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 24px;
+}
+
+.summary-grid article {
+  border: 1px solid #dbe4df;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 20px;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.06);
+}
+
+.summary-grid span,
+.summary-grid strong {
+  display: block;
+}
+
+.summary-grid span {
+  color: #687771;
+  margin-bottom: 8px;
+}
+
+.summary-grid strong {
+  font-size: 1.7rem;
+  color: #17211d;
+}
+
+.chart-grid {
+  grid-template-columns: minmax(280px, 420px) 1fr;
+}
+
+.chart-panel h2 {
+  margin-bottom: 14px;
+}
+
+.chart-box {
+  position: relative;
+  height: 340px;
+}
+
+.empty {
+  margin: 12px 0 0;
+  color: #687771;
+}
+
+@media (max-width: 980px) {
+  .summary-grid,
+  .chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
