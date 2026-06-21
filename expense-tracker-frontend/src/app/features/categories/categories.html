@@ -1,0 +1,64 @@
+﻿<section class="page-header">
+  <div>
+    <p class="eyebrow">Categories</p>
+    <h1>Organize every rupee</h1>
+    <p>Use default categories or create your own income and expense buckets.</p>
+  </div>
+</section>
+
+<section class="management-grid">
+  <form class="panel" [formGroup]="form" (ngSubmit)="submit()">
+    <h2>{{ editingId ? 'Edit category' : 'Add category' }}</h2>
+
+    <label>
+      Name
+      <input type="text" formControlName="name" placeholder="Groceries" />
+    </label>
+
+    <label>
+      Type
+      <select formControlName="type">
+        @for (type of typeOptions; track type) {
+          <option [value]="type">{{ type }}</option>
+        }
+      </select>
+    </label>
+
+    <label>
+      Color
+      <input type="color" formControlName="color" />
+    </label>
+
+    @if (errorMessage) {
+      <div class="alert">{{ errorMessage }}</div>
+    }
+
+    <div class="actions">
+      <button class="primary-button" type="submit">{{ editingId ? 'Update' : 'Create' }}</button>
+      <button class="secondary-button" type="button" (click)="resetForm()">Clear</button>
+    </div>
+  </form>
+
+  <div class="panel list-panel">
+    <h2>Available categories</h2>
+    @if (loading) {
+      <p>Loading categories...</p>
+    } @else {
+      <div class="category-list">
+        @for (category of categories; track category.id) {
+          <article class="category-row">
+            <span class="swatch" [style.background]="category.color"></span>
+            <div>
+              <strong>{{ category.name }}</strong>
+              <small>{{ category.type }} {{ category.global ? 'Default' : 'Custom' }}</small>
+            </div>
+            <div class="row-actions">
+              <button type="button" (click)="edit(category)" [disabled]="category.global">Edit</button>
+              <button type="button" class="danger" (click)="delete(category)" [disabled]="category.global">Delete</button>
+            </div>
+          </article>
+        }
+      </div>
+    }
+  </div>
+</section>
