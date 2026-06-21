@@ -1,0 +1,36 @@
+﻿# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.metadata/
+.settings/
+*.iml
+*.class
+
+# Maven / Java
+target/
+*.log
+dependency-reduced-pom.xml
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local database / Docker
+*.db
+docker-data/
+
+# IDE project metadata
+.classpath
+.project
