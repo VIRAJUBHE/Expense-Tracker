@@ -1,0 +1,29 @@
+<div class="layout-shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">ET</span>
+      <div>
+        <strong>Expense Tracker</strong>
+        <span>Budget Planner</span>
+      </div>
+    </div>
+
+    <nav aria-label="Primary navigation">
+      <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/transactions" routerLinkActive="active">Transactions</a>
+      <a routerLink="/categories" routerLinkActive="active">Categories</a>
+      <a routerLink="/budgets" routerLinkActive="active">Budgets</a>
+      <a routerLink="/recurring" routerLinkActive="active">Recurring</a>
+    </nav>
+
+    <div class="account" *ngIf="currentUser$ | async as user">
+      <span>{{ user.name }}</span>
+      <small>{{ user.email }}</small>
+      <button type="button" (click)="logout()">Logout</button>
+    </div>
+  </aside>
+
+  <main class="content">
+    <router-outlet />
+  </main>
+</div>

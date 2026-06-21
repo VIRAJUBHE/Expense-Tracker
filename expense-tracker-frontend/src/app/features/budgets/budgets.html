@@ -1,0 +1,59 @@
+<section class="page-header">
+  <div>
+    <p class="eyebrow">Budgets</p>
+    <h1>Plan monthly limits</h1>
+    <p>Set category-wise limits and monitor spend for the selected month.</p>
+  </div>
+</section>
+
+<section class="budget-grid">
+  <form class="panel" [formGroup]="periodForm" (ngSubmit)="loadUsage()">
+    <h2>Budget period</h2>
+    <label>Month <input type="number" formControlName="month" min="1" max="12" /></label>
+    <label>Year <input type="number" formControlName="year" min="2000" max="2100" /></label>
+    <button class="primary-button" type="submit">Load</button>
+  </form>
+
+  <form class="panel" [formGroup]="form" (ngSubmit)="submit()">
+    <h2>Set monthly limit</h2>
+    <label>
+      Category
+      <select formControlName="categoryId">
+        <option [ngValue]="0">Select category</option>
+        @for (category of expenseCategories(); track category.id) {
+          <option [ngValue]="category.id">{{ category.name }}</option>
+        }
+      </select>
+    </label>
+    <label>Monthly limit <input type="number" formControlName="monthlyLimit" min="0.01" step="0.01" /></label>
+    <button class="primary-button" type="submit">Save budget</button>
+  </form>
+</section>
+
+@if (errorMessage) {
+  <div class="alert page-alert">{{ errorMessage }}</div>
+}
+
+<section class="usage-list">
+  @for (usage of usages; track usage.budgetId) {
+    <article class="usage-card">
+      <div class="usage-head">
+        <span class="swatch" [style.background]="usage.categoryColor"></span>
+        <div>
+          <strong>{{ usage.categoryName }}</strong>
+          <small>{{ usage.spent | currency: 'INR' }} of {{ usage.monthlyLimit | currency: 'INR' }}</small>
+        </div>
+        <button type="button" (click)="delete(usage)">Delete</button>
+      </div>
+      <div class="progress" aria-label="Budget usage">
+        <span [style.width]="progressWidth(usage)"></span>
+      </div>
+      <div class="usage-meta">
+        <span>{{ usage.percentageUsed }}% used</span>
+        <span [class.over]="usage.remaining < 0">{{ usage.remaining | currency: 'INR' }} remaining</span>
+      </div>
+    </article>
+  } @empty {
+    <div class="panel empty">No budgets set for this period.</div>
+  }
+</section>

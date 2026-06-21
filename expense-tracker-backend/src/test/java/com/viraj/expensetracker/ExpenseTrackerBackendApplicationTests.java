@@ -1,4 +1,4 @@
-﻿package com.viraj.expensetracker;
+package com.viraj.expensetracker;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

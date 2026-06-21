@@ -1,0 +1,107 @@
+@use '../../../styles/page';
+
+.budget-grid {
+  display: grid;
+  grid-template-columns: 260px minmax(280px, 420px);
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.usage-list {
+  display: grid;
+  gap: 14px;
+}
+
+.usage-card {
+  border: 1px solid #dbe4df;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 18px;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.06);
+}
+
+.usage-head,
+.usage-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.usage-head div {
+  flex: 1;
+}
+
+.usage-head strong,
+.usage-head small {
+  display: block;
+}
+
+.usage-head small,
+.usage-meta {
+  color: #687771;
+}
+
+.swatch {
+  width: 14px;
+  height: 42px;
+  border-radius: 8px;
+}
+
+.progress {
+  height: 12px;
+  overflow: hidden;
+  margin: 16px 0 10px;
+  border-radius: 999px;
+  background: #e5ece8;
+}
+
+.progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #0f766e;
+}
+
+.usage-meta {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.over {
+  color: #b42318;
+  font-weight: 800;
+}
+
+.primary-button,
+.usage-head button {
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.primary-button {
+  border: 0;
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.usage-head button {
+  border: 1px solid #cbd8d2;
+  background: #ffffff;
+  color: #b42318;
+}
+
+.page-alert {
+  margin-bottom: 16px;
+}
+
+.empty {
+  color: #687771;
+}
+
+@media (max-width: 860px) {
+  .budget-grid {
+    grid-template-columns: 1fr;
+  }
+}
